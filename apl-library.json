@@ -1,20 +1,20 @@
 {
-  "name": "matscipy",
-  "package": "matscipy",
-  "version": "1.0.0",
-  "title": "مكتبة matscipy — مكتبة matscipy للغة APL للغة APL",
-  "description": "مكتبة matscipy للغة APL. كلمات عربية للغة APL تلف حزمة matscipy.",
-  "entry": "matscipy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "matscipy"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "matscipy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-matscipy"
+ "name": "matscipy",
+ "package": "matscipy",
+ "version": "1.0.0",
+ "title": "مكتبة matscipy للغة APL",
+ "description": "مكتبة matscipy للغة APL. كلمات عربية للغة APL تلف حزمة matscipy.",
+ "entry": "matscipy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "matscipy"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "matscipy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-matscipy"
 }
